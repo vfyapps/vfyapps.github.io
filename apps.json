@@ -1,0 +1,206 @@
+{
+  "featured": "pricing-tool",
+  "departments": [
+    {
+      "id": "contracting",
+      "name": {
+        "nl": "Contracting",
+        "de": "Contracting",
+        "fr": "Contracting"
+      }
+    },
+    {
+      "id": "marketing",
+      "name": {
+        "nl": "Marketing",
+        "de": "Marketing",
+        "fr": "Marketing"
+      }
+    },
+    {
+      "id": "partners",
+      "name": {
+        "nl": "Partners",
+        "de": "Partner",
+        "fr": "Partenaires"
+      }
+    },
+    {
+      "id": "foto",
+      "name": {
+        "nl": "Foto",
+        "de": "Foto",
+        "fr": "Photo"
+      }
+    },
+    {
+      "id": "succes",
+      "name": {
+        "nl": "Succes team",
+        "de": "Success-Team",
+        "fr": "Équipe Succès"
+      }
+    },
+    {
+      "id": "hr",
+      "name": {
+        "nl": "HR",
+        "de": "HR",
+        "fr": "RH"
+      }
+    },
+    {
+      "id": "finance",
+      "name": {
+        "nl": "Finance",
+        "de": "Finance",
+        "fr": "Finance"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "id": "pricing-tool",
+      "name": {
+        "nl": "Prijsformulier",
+        "de": "Preisformular",
+        "fr": "Formulaire de prix"
+      },
+      "description": {
+        "nl": "Leg seizoenstarieven, periodes en aankomstregels per woning vast, maak het exportbestand voor Ares en genereer eigenaarscontracten.",
+        "de": "Lege Saisonpreise, Zeiträume und Anreiseregeln pro Unterkunft fest, erstelle die Exportdatei für Ares und generiere Eigentümerverträge.",
+        "fr": "Définis les tarifs saisonniers, les périodes et les règles d'arrivée par hébergement, crée le fichier d'export pour Ares et génère les contrats propriétaires."
+      },
+      "url": "https://vfyapps.github.io/Pricing-tool/",
+      "image": "img/pricing-tool.png",
+      "department": "contracting",
+      "icon": "tag",
+      "repo": "Pricing-tool",
+      "keywords": [
+        "pricing",
+        "prijs",
+        "omzet",
+        "prognose",
+        "contract",
+        "eigenaar",
+        "ares",
+        "seizoen",
+        "tarieven",
+        "export",
+        "preis",
+        "vertrag",
+        "prix",
+        "contrat"
+      ]
+    },
+    {
+      "id": "airbnb-bottom10",
+      "name": {
+        "nl": "Airbnb-reviewmonitor",
+        "de": "Airbnb-Bewertungsmonitor",
+        "fr": "Suivi des avis Airbnb"
+      },
+      "description": {
+        "nl": "Vergelijk twee Airbnb Bottom 10%-exports en zie per verhuurexpert welke huizen erbij zijn gekomen.",
+        "de": "Vergleiche zwei Airbnb-Bottom-10%-Exporte und sieh pro Vermietungsexperte, welche Häuser neu dazugekommen sind.",
+        "fr": "Compare deux exports Airbnb « Bottom 10 % » et vois, par expert en location, quelles maisons s'y sont ajoutées."
+      },
+      "url": "https://vfyapps.github.io/airbnb-bottom10-tracker/",
+      "image": "img/airbnb-bottom10.png",
+      "department": "contracting",
+      "audience": {
+        "nl": "Contracting management",
+        "de": "Contracting Management",
+        "fr": "Contracting management"
+      },
+      "icon": "trend",
+      "repo": "airbnb-bottom10-tracker",
+      "keywords": [
+        "airbnb",
+        "reviews",
+        "verhuurexpert",
+        "bottom 10",
+        "tracker",
+        "vergelijker",
+        "bewertungen",
+        "avis"
+      ]
+    },
+    {
+      "id": "photography",
+      "name": "Photo shoot price calculator",
+      "description": {
+        "nl": "Bereken wat een fotoshoot kost per woning en locatie, op basis van de fotograaftarieven van 2026.",
+        "de": "Berechne, was ein Fotoshooting pro Unterkunft und Standort kostet, auf Basis der Fotografentarife 2026.",
+        "fr": "Calcule le coût d'un shooting photo par hébergement et par lieu, sur la base des tarifs photographes 2026."
+      },
+      "url": "https://vfyapps.github.io/Photography/",
+      "image": "img/photography.png",
+      "department": "foto",
+      "icon": "camera",
+      "repo": "Photography",
+      "keywords": [
+        "fotografie",
+        "fotograaf",
+        "fotoshoot",
+        "offerte",
+        "kosten",
+        "prijs",
+        "fotograf",
+        "preis",
+        "photographe",
+        "devis",
+        "prix"
+      ]
+    },
+    {
+      "id": "foto-uniqizer",
+      "name": "Photo Uniqizer",
+      "description": {
+        "nl": "Maak van één foto meerdere unieke bestanden voor Ares, zonder zichtbaar verschil. Handig bij combi-woningen.",
+        "de": "Mach aus einem Foto mehrere eindeutige Dateien für Ares, ohne sichtbaren Unterschied. Praktisch bei Kombi-Unterkünften.",
+        "fr": "Crée plusieurs fichiers uniques à partir d'une seule photo pour Ares, sans différence visible. Pratique pour les hébergements combinés."
+      },
+      "url": "https://vfyapps.github.io/foto-uniqizer/",
+      "image": "img/foto-uniqizer.png",
+      "department": "foto",
+      "icon": "copy",
+      "repo": "foto-uniqizer",
+      "keywords": [
+        "foto",
+        "uniek",
+        "dubbel",
+        "combi",
+        "ares",
+        "upload",
+        "eindeutig",
+        "unique"
+      ]
+    },
+    {
+      "id": "floorplan",
+      "name": "Floor plan sketch",
+      "description": {
+        "nl": "Teken een plattegrond terwijl je in de woning staat en pas hem aan na een verbouwing.",
+        "de": "Zeichne einen Grundriss, während du in der Unterkunft bist, und passe ihn nach einem Umbau an.",
+        "fr": "Dessine un plan pendant que tu es dans l'hébergement et adapte-le après des travaux."
+      },
+      "url": "https://vfyapps.github.io/floorplan/",
+      "image": "img/floorplan.png",
+      "department": "foto",
+      "icon": "floorplan",
+      "repo": "floorplan",
+      "keywords": [
+        "plattegrond",
+        "tekenen",
+        "kamers",
+        "indeling",
+        "schets",
+        "grundriss",
+        "zeichnen",
+        "plan",
+        "dessiner"
+      ]
+    }
+  ]
+}

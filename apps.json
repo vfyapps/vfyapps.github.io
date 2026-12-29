@@ -94,6 +94,74 @@
       ]
     },
     {
+      "id": "price-extension",
+      "name": {
+        "nl": "Prijzen doortrekken",
+        "de": "Preise fortschreiben",
+        "fr": "Prolonger les prix"
+      },
+      "description": {
+        "nl": "Trek prijzen en verhuurinstellingen van een woning door naar een nieuw seizoen met een conversietabel, controleer het voorbeeld en download het Excel-bestand.",
+        "de": "Schreibe Preise und Vermietungseinstellungen einer Unterkunft mit einer Umrechnungstabelle in eine neue Saison fort, prüfe die Vorschau und lade die Excel-Datei herunter.",
+        "fr": "Prolonge les prix et les réglages de location d'un hébergement vers une nouvelle saison avec une table de conversion, vérifie l'aperçu et télécharge le fichier Excel."
+      },
+      "url": "https://vfyapps.github.io/price-extension/",
+      "image": "img/price-extension.png",
+      "department": "contracting",
+      "icon": "calendar",
+      "repo": "price-extension",
+      "keywords": [
+        "manual price extension",
+        "prijs",
+        "prijzen",
+        "verlengen",
+        "doortrekken",
+        "conversietabel",
+        "seizoen",
+        "excel",
+        "ares",
+        "preise",
+        "verlängern",
+        "umrechnungstabelle",
+        "saison",
+        "prix",
+        "prolonger",
+        "conversion"
+      ]
+    },
+    {
+      "id": "acco-performance-benchmark",
+      "name": "Acco Performance Benchmark",
+      "description": {
+        "nl": "Vergelijk prijzen en prestaties van woningen met vorig jaar en met andere woningen, en exporteer het resultaat.",
+        "de": "Vergleiche Preise und Leistung von Unterkünften mit dem Vorjahr und mit anderen Unterkünften und exportiere das Ergebnis.",
+        "fr": "Compare les prix et les performances des hébergements avec l'année précédente et avec d'autres hébergements, puis exporte le résultat."
+      },
+      "url": "https://vfyapps.github.io/acco-performance-benchmark/",
+      "image": "img/acco-performance-benchmark.png",
+      "department": "contracting",
+      "icon": "trend",
+      "repo": "acco-performance-benchmark",
+      "keywords": [
+        "benchmark",
+        "price compare",
+        "prijs",
+        "vergelijken",
+        "bezetting",
+        "omzet",
+        "boekingen",
+        "portfolio",
+        "yoy",
+        "vorig jaar",
+        "preisvergleich",
+        "auslastung",
+        "umsatz",
+        "comparer",
+        "prix",
+        "occupation"
+      ]
+    },
+    {
       "id": "airbnb-bottom10",
       "name": {
         "nl": "Airbnb-reviewmonitor",
